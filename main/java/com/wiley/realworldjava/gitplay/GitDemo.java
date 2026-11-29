@@ -4,7 +4,7 @@ public class GitDemo {
     private String description;
 
    public GitDemo(String description) {
-      this.description = description;
+      this.description = description;  
    }
 
    public void displayDescription() {
@@ -13,8 +13,14 @@ public class GitDemo {
 
     public static void main(String[] args) {
        GitDemo demo = new GitDemo("Hello, Git!");
+       
 
         // Display the initial description
-        demo.displayDescription();
+        demo.displayDescription();           //Make some changes and commit
+        
+        // Make some changes and commit
+        demo.displayDescription = "Version control with Git is fun and easy."
+        demo.displayDescription(); 
+        
     }
 }
